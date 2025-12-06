@@ -1,0 +1,17 @@
+@import url("./main.css");
+
+#contact-section{
+  display: flex;
+  overflow: wrap;
+  justify-content: space-around;
+  align-items: center;
+  ul {
+    list-style-type: none;
+    line-height: 2rem;
+  } 
+
+}
+
+main {
+  height: 100vh ;
+}

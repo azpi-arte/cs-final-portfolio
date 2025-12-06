@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title> Page Title </title>
+    <meta name="description" content="Page description">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="./assets/images/favicon_io/favicon-16x16.png" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/about-me.css">
+    <script src="./assets/js/main.js"></script>
+    <script src="components/header.js"> </script>
+    <script src="components/custom-footer.js"> </script>
+  </head>
+
+  <body id="page-body">
+    <noscript>
+      <p> This website requires javascript enabled for full functionality. </p>
+    </noscript>
+
+    <nav-bar></nav-bar>
+
+    <main>
+      <!-- CUD Form -->
+      <form id="card-form">
+        <h1> <abr> CUD </abr> Card form </h1>
+        <label for="title-input" >Title</label>
+        <input name="title" type="text" id="title-input" list="local-card-titles" minlength="1" maxlength="100" required>
+
+        <label for="image-input" >Image URL/Name</label>
+        <input name="image-name" type="url" id="image-input" maxlength="500" required>
+        <aside> Accepts URLs and pre-processed image names </aside>
+
+        <label for="description-input" >Description</label>
+        <textarea name="description" type="text" id="description-input" rows="4" minlength="1" maxlength="1000" required></textarea>
+
+        <label for="link-input"> Reading Link URL </label>
+        <input name="link" type="url" id="link-input" maxlength="500" required>
+
+        <crud-buttons>
+          <button type="submit" id="post-card-button"> POST </button>
+          <button type="submit" id="put-card-button"> PUT </button>
+          <button type="submit" id="delete-card-button"> DELETE </button> 
+        </crud-buttons>
+        
+       </form>
+    </main>
+
+    <hr>
+
+    <footer>
+      <small> &copy; 2025 Jesus Azpitarte. Licensed under 
+        <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener noreferrer">
+          CC&nbsp;BY-NC-ND&nbsp;4.0
+        </a>. Viewing only.
+      </small>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/project-card-cud.js"></script>
+
+  </body>
+</html>
